@@ -1,7 +1,7 @@
 const ASSETS = {
   exe: "https://github.com/Level237/recflow-app/releases/download/v0.1.0/Recflow_0.1.0_x64-setup.exe",
-  deb: "https://github.com/Level237/recflow-app/releases/download/v0.1.0/Recflow_0.1.0_amd64.deb",
-  rpm: "https://github.com/Level237/recflow-app/releases/download/v0.1.0/Recflow-0.1.0-1.x86_64.rpm",
+  deb: "https://github.com/Level237/recflow-app/releases/download/v1.0.0/Recflow_1.0.0_amd64.deb",
+  rpm: "https://github.com/Level237/recflow-app/releases/download/v1.0.0/Recflow-1.0.0-1.x86_64.rpm",
 } as const;
 
 export const DOWNLOADS = {

@@ -68,7 +68,7 @@ export function PrivacySection() {
             className="h-6 w-6 rounded-md"
           />
           <span className="font-medium text-white/70">Recflow</span>
-          <span>v0.1.0</span>
+          <span>v1.0.0</span>
         </div>
         <p>Screen recorder for Linux and Windows</p>
       </footer>
